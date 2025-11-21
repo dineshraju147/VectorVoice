@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "m5-forecast": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server"],
+      "cwd": "/Users/dineshraju/dinesh_env/git_repos/m5_forecast_dataset"
+    }
+  }
+}
+
